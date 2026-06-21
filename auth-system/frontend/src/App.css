@@ -1,0 +1,242 @@
+.screen-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface);
+  position: relative;
+}
+
+.auth-header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.auth-logo {
+  width: 80px;
+  height: 80px;
+  background-color: var(--primary-light);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 20px;
+  color: var(--primary);
+}
+
+.auth-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.auth-form {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  flex: 1;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.input-group input {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  background-color: #f9fafb;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: var(--surface);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.error-message {
+  color: var(--danger);
+  font-size: 14px;
+  text-align: center;
+  min-height: 20px;
+}
+
+/* OTP Specific styles */
+.otp-header {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  position: relative;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+
+.back-btn:hover {
+  background-color: #f3f4f6;
+}
+
+.otp-title-area {
+  flex: 1;
+  text-align: center;
+  margin-right: 32px; /* to balance back button */
+}
+
+.otp-title-area h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.otp-instructions {
+  text-align: center;
+  padding: 0 20px;
+  margin-bottom: 30px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.otp-email-display {
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.otp-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 30px;
+}
+
+.otp-digit {
+  width: 45px;
+  height: 55px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  background-color: #f9fafb;
+  transition: all 0.2s;
+}
+
+.otp-digit:focus {
+  outline: none;
+  border-color: var(--primary);
+  background-color: var(--surface);
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
+.resend-container {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.resend-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 4px;
+}
+
+.resend-btn:disabled {
+  color: var(--text-muted);
+  cursor: default;
+}
+
+/* Test OTP Card Styles */
+.test-otp-card {
+  margin: 0 20px 24px;
+  padding: 16px;
+  background-color: #f5f3ff;
+  border: 1px dashed #c084fc;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(147, 51, 234, 0.05);
+}
+
+.test-otp-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #6b21a8;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.test-otp-pulse {
+  width: 8px;
+  height: 8px;
+  background-color: #a855f7;
+  border-radius: 50%;
+  box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.7);
+  animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(168, 85, 247, 0.7);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 8px rgba(168, 85, 247, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(168, 85, 247, 0);
+  }
+}
+
+.test-otp-card p {
+  font-size: 13px;
+  color: #581c87;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.test-otp-code {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  color: #7e22ce;
+  background-color: #faf5ff;
+  padding: 8px 16px;
+  border-radius: 8px;
+  display: inline-block;
+  border: 1px solid #e9d5ff;
+}
